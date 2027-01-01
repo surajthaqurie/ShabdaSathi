@@ -1,0 +1,8 @@
+# Made by npm
+node_modules/
+dist/
+
+# New mock tests that are not ready, and the names of the people who read them
+questions/drafts/
+questions/review/
+questions/approvals.json

@@ -1,0 +1,55 @@
+{
+  "manifest_version": 3,
+  "name": "ShabdaSathi: English to Nepali Dictionary and PTE Practice",
+  "description": "Look up English words with Nepali meanings, and practice for the PTE exam with guides, timing and clear feedback.",
+  "version": "1.0.0",
+  "minimum_chrome_version": "123",
+  "permissions": [
+    "storage",
+    "scripting",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://api.dictionaryapi.dev/*",
+    "https://translate.googleapis.com/*",
+    "https://api.mymemory.translated.net/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Look up a word",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png",
+      "48": "icons/48.png"
+    }
+  },
+  "icons": {
+    "16": "icons/16.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "popup.html"
+      ],
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ]
+    }
+  ],
+  "short_name": "ShabdaSathi",
+  "optional_host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "options_ui": {
+    "page": "practice.html",
+    "open_in_tab": true
+  }
+}

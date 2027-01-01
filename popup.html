@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>ShabdaSathi</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body class="popup">
+    <form id="search">
+      <input id="query" type="text" placeholder="Say or type an English word" aria-label="English word"
+             autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="80" autofocus>
+      <button id="mic" type="button" aria-label="Speak a word" aria-pressed="false" title="Speak a word">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="9" y="3" width="6" height="11" rx="3"/>
+          <path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3"/>
+        </svg>
+      </button>
+    </form>
+
+    <p id="status" role="status" hidden></p>
+
+    <main id="result" hidden>
+      <div id="heard" hidden>
+        <span>Or did you say</span>
+        <span id="heard-words" class="chips"></span>
+      </div>
+
+      <header>
+        <h1 id="word"></h1>
+        <span id="ipa"></span>
+        <button id="listen" type="button" aria-label="Hear the pronunciation" title="Hear the pronunciation">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/>
+          </svg>
+        </button>
+        <button id="save" type="button" aria-pressed="false">Save</button>
+      </header>
+
+      <section id="translation" hidden>
+        <p id="translated"></p>
+        <p id="roman"></p>
+        <p id="others"></p>
+      </section>
+
+      <p id="note" hidden></p>
+      <div id="parts"></div>
+
+      <div id="synonyms" hidden>
+        <h2>Similar words</h2>
+        <div id="synonym-words" class="chips"></div>
+      </div>
+      <p id="credit"></p>
+    </main>
+
+    <div id="home" hidden>
+      <button id="practice" type="button">
+        <span>Practice for PTE</span>
+        <span id="due"></span>
+      </button>
+      <button id="use-page" type="button">Practice with this page</button>
+      <section id="recent" hidden>
+        <div class="recent-head">
+          <h2>Recent words</h2>
+          <button id="clear" type="button">Clear</button>
+        </div>
+        <ul id="recent-words"></ul>
+      </section>
+    </div>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "shabdasathi",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "package": "node scripts/package.js",
+    "questions": "node scripts/questions.js"
+  },
+  "devDependencies": {
+    "@anthropic-ai/sdk": "^1.25.0"
+  }
+}
