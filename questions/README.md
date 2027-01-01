@@ -7,12 +7,12 @@ New tests reach users without a new version of the extension. ShabdaSathi looks 
 Any website with https works. With GitHub Pages, which is free for public repositories:
 
 1. Run `npm run questions -- site`. It builds `dist/site/` with the privacy policy and the approved tests.
-2. Create a public GitHub repository, for example `shabdasathi`, and upload everything inside `dist/site/`, also `.nojekyll`.
+2. Create a public GitHub repository, for example `ShabdaSathi`, and upload everything inside `dist/site/`, also `.nojekyll`.
 3. In the repository, open Settings, then Pages, and choose "Deploy from a branch" with the main branch.
-4. Put the address of the questions folder in `lib/config.js`, with a slash at the end: `https://NAME.github.io/shabdasathi/questions/`
+4. Put the address of the questions folder in `lib/config.js`, with a slash at the end: `https://NAME.github.io/ShabdaSathi/questions/`
 5. Raise the version in `manifest.json` and `package.json`, run `npm run package`, and upload the ZIP to the Chrome Web Store.
 
-The privacy policy for the store is then at `https://NAME.github.io/shabdasathi/privacy.html`.
+The privacy policy for the store is then at `https://NAME.github.io/ShabdaSathi/privacy.html`.
 
 ## For every new test
 
